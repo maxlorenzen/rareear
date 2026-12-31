@@ -37,3 +37,8 @@ input { font-family: "Tahoma", "Arial", "Arabic Transparent"; font-size: 14px }
 /* Tighter space between the contact intro and the form */
 #contact + p { margin-bottom: 8px; }
 .contact label:first-child { margin-top: 0; }
+
+/* Collapsible "More Work" */
+.more { margin: 0 0 2.5em; }
+.more summary { font-family: 'Vollkorn', serif; font-size: 2rem; font-weight: 500; text-align: center; cursor: pointer; padding: 8px 0; }
+.more summary:hover { text-decoration: underline; }
