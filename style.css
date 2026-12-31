@@ -33,3 +33,7 @@ input { font-family: "Tahoma", "Arial", "Arabic Transparent"; font-size: 14px }
 .contact textarea { max-width: 420px; resize: vertical; }
 .contact button { margin-top: 18px; padding: 6px 28px; font-family: 'Vollkorn', serif; font-weight: 700; font-size: 1.05rem; color: #111; background: #c8c8c8; border: 2px solid #111; border-radius: 6px; cursor: pointer; }
 .contact .hp { display: none; }
+
+/* Tighter space between the contact intro and the form */
+#contact + p { margin-bottom: 8px; }
+.contact label:first-child { margin-top: 0; }
