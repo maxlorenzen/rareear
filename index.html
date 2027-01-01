@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&amp;family=Nunito:ital,wght@0,200..1000;1,200..1000&amp;family=Vollkorn:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet">
   <link rel="shortcut icon" href="images/pyramidsquarenotext_tight_500_128x128.png" type="image/x-icon">
-  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 <!-- Nav Bar -->
@@ -48,7 +48,9 @@ See some of Max's credits on <a href="https://www.discogs.com/artist/4770998-Max
     <em>The Vampire Lestat (Original Series Score)</em>
   </div>
   <div class="feature">
-    <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=OLAK5uy_n3GPWBa8LmseMUXK9OaiQybZJI2ZNBZ6Y" title="Play Sad Songs from an Optimist by Alex Hartley" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+    <button type="button" class="cover" data-src="https://www.youtube-nocookie.com/embed/videoseries?list=OLAK5uy_n3GPWBa8LmseMUXK9OaiQybZJI2ZNBZ6Y&amp;autoplay=1" aria-label="Play Sad Songs from an Optimist by Alex Hartley">
+      <img src="https://i.ytimg.com/vi/Du6rmi_cLhw/maxresdefault.jpg" alt="">
+    </button>
     <span class="role">Mastering &middot; 2026</span>
     <strong><a href="https://www.youtube.com/playlist?list=OLAK5uy_n3GPWBa8LmseMUXK9OaiQybZJI2ZNBZ6Y" target="_blank" rel="noopener">Alex Hartley</a></strong>
     <em>Sad Songs from an Optimist</em>
@@ -134,5 +136,19 @@ See some of Max's credits on <a href="https://www.discogs.com/artist/4770998-Max
   <br>
   &copy;2026 Rare Ear
 </footer>
+<script>
+/* Show album art first; load the YouTube player when it is clicked */
+document.querySelectorAll('.cover').forEach(function (button) {
+  button.addEventListener('click', function () {
+    var player = document.createElement('iframe');
+    player.src = button.dataset.src;
+    player.title = button.getAttribute('aria-label');
+    player.referrerPolicy = 'strict-origin-when-cross-origin';
+    player.allow = 'autoplay; encrypted-media; picture-in-picture';
+    player.allowFullscreen = true;
+    button.replaceWith(player);
+  });
+});
+</script>
 </body>
 </html>

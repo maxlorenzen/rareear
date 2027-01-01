@@ -42,3 +42,9 @@ input { font-family: "Tahoma", "Arial", "Arabic Transparent"; font-size: 14px }
 .more { margin: 0 0 2.5em; }
 .more summary { font-family: 'Vollkorn', serif; font-size: 2rem; font-weight: 500; text-align: center; cursor: pointer; padding: 8px 0; }
 .more summary:hover { text-decoration: underline; }
+
+/* YouTube cover, styled like the Bandcamp cards until clicked */
+.feature .cover { display: block; position: relative; width: 100%; aspect-ratio: 1; margin: 0 0 8px; padding: 0; border: 0; background: #000; cursor: pointer; }
+.cover img { width: 100%; height: 100%; object-fit: cover; }
+.cover::before { content: ""; position: absolute; left: 10px; bottom: 10px; width: 38px; height: 38px; background: rgba(0,0,0,.75); }
+.cover::after { content: ""; position: absolute; left: 24px; bottom: 21px; border-style: solid; border-width: 8px 0 8px 13px; border-color: transparent transparent transparent #fff; }
